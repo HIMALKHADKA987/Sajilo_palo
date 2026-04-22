@@ -1,0 +1,1 @@
+export default function WaitBadge({ level="moderate", label="Estimated Wait", time="--" }){return(<div className={`wait-badge ${String(level).toLowerCase()}`}><span className="wait-label">{label}</span><span className="wait-time">{time}</span></div>);}

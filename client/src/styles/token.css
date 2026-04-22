@@ -1,0 +1,46 @@
+:root{--panel:var(--panel,#ffffff);--border:var(--border,#e2e8f0);--muted:var(--muted,#64748b);--primary:var(--primary,#0ea5e9);--shadow:var(--shadow,0 8px 22px rgba(15,23,42,.06));--ink:#0d1f33}
+
+/* Shell & header */
+.gt-shell{width:min(100vw,720px);margin:clamp(.75rem,4vw,1.25rem) auto;border:1px solid var(--border);border-radius:16px;background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.gt-header{background:#0d1f33;color:#fff;padding:1rem 1.25rem}
+.gt-title-row{display:flex;align-items:center;justify-content:space-between}
+.gt-title{margin:0;font-size:1.25rem;letter-spacing:.2px}
+.chip{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);padding:.35rem .6rem;border-radius:9999px;font-weight:600}
+.chip:hover{filter:brightness(1.1)}
+
+/* Office status card */
+.gt-office-card{margin-top:.75rem;background:linear-gradient(135deg,#10263f 0%,#143a63 100%);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.9rem}
+.gt-office-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:#e5e7eb}
+.gt-office-name{font-weight:700;color:#fff}
+.gt-office-type{font-size:.92rem;color:#cbd5e1}
+.gt-office-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:.6rem}
+.gt-office-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:.45rem .6rem;color:#e5e7eb;font-size:.92rem}
+
+/* Body & sections */
+.gt-body{padding:1rem 1.25rem;background:var(--panel)}
+.gt-section{display:grid;gap:.6rem;margin-bottom:1rem}
+.gt-section-title{margin:0;color:var(--ink);font-size:1.05rem}
+
+/* Service list as selectable cards */
+.gt-services-list{display:grid;gap:.6rem}
+.gt-radio{position:relative;display:flex;align-items:center;border:1px solid var(--border);border-radius:12px;background:#fff;padding:.65rem .75rem;box-shadow:var(--shadow)}
+.gt-radio input{position:absolute;opacity:0;pointer-events:none}
+.gt-radio-content{display:flex;align-items:center;gap:.6rem;width:100%}
+.gt-radio-left{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:#f1f5f9;border:1px solid var(--border)}
+.gt-service-icon{width:22px;height:22px}
+.gt-radio-info{display:grid;gap:.2rem}
+.gt-radio-title{font-weight:700;color:var(--ink);font-size:.98rem}
+.gt-radio-sub{color:#334155;font-size:.88rem}
+.gt-radio.active{border-color:var(--primary);box-shadow:0 0 0 3px rgba(14,165,233,.25);background:#f0f9ff}
+
+/* Footer CTA */
+.gt-footer{position:sticky;bottom:0;padding:.75rem 1.25rem;background:#fff;border-top:1px solid var(--border)}
+.gt-primary{width:100%;padding:.85rem 1rem;border-radius:12px;background:var(--primary,#3b82f6);color:#fff;font-weight:700;border:1px solid transparent}
+.gt-primary:hover{filter:brightness(1.02)}
+.gt-primary:disabled{opacity:.6;cursor:not-allowed}
+
+/* Utilities */
+.empty{padding:1rem;border:1px dashed var(--border);border-radius:12px;color:#64748b;background:#fff}
+
+/* Responsive */
+@media (max-width:520px){.gt-shell{margin:.75rem}.gt-header{padding:.85rem 1rem}.gt-body{padding:.85rem 1rem}.gt-office-grid{grid-template-columns:1fr}}

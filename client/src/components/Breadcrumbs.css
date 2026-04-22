@@ -1,0 +1,122 @@
+.premium-breadcrumb-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 2rem;
+    width: fit-content;
+    animation: slideInDown 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bc-home-btn {
+    background: var(--dash-primary, #0ca39a);
+    color: white;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(12, 163, 154, 0.3);
+    white-space: nowrap;
+}
+
+.bc-home-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: white;
+}
+
+.bc-home-btn:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(12, 163, 154, 0.5);
+    background: #0dd6cc;
+}
+
+.bc-home-btn:active {
+    transform: translateY(0) scale(0.97);
+}
+
+.bc-separator-line {
+    width: 1px;
+    height: 24px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.bc-list {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.bc-link {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.bc-link:hover {
+    color: white;
+}
+
+.bc-chevron {
+    color: rgba(255, 255, 255, 0.2);
+    display: flex;
+}
+
+.bc-label {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.bc-current {
+    color: var(--dash-primary, #0ca39a);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Light Theme Support (for Selection pages) */
+.selection-shell .premium-breadcrumb-nav {
+    background: rgba(15, 23, 42, 0.03);
+    border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.selection-shell .bc-link,
+.selection-shell .bc-label {
+    color: #64748b;
+}
+
+.selection-shell .bc-link:hover {
+    color: #1e293b;
+}
+
+.selection-shell .bc-separator-line {
+    background: rgba(15, 23, 42, 0.1);
+}
+
+.selection-shell .bc-chevron {
+    color: #cbd5e1;
+}

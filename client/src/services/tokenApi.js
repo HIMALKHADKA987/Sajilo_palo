@@ -1,0 +1,1 @@
+const API = import.meta.env.VITE_API_URL;export async function generateToken(payload){const r=await fetch(`${API}/api/tokens/generate`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});const d=await r.json();if(!r.ok)throw new Error(d?.error||"Failed to generate token");return d;}

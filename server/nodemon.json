@@ -1,0 +1,6 @@
+{
+  "delay": 1500,
+  "ignore": ["node_modules", "uploads", "*.test.js", "scratch"],
+  "ext": "js,json",
+  "verbose": true
+}

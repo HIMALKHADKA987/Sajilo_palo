@@ -1,0 +1,2 @@
+const API = import.meta.env.VITE_API_URL;
+export async function getEWT(serviceId){const r=await fetch(`${API}/api/ai/ewt?serviceId=${encodeURIComponent(serviceId)}`);const d=await r.json();if(!r.ok)throw new Error(d?.error||"Failed to get EWT");return d;}
